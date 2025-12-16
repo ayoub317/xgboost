@@ -326,7 +326,7 @@ class RabitTracker(object):
             self.accept_slaves(nslave)
 
         self.thread = Thread(target=run, args=())
-        self.thread.setDaemon(True)
+        self.thread.daemon = True
         self.thread.start()
 
     def join(self):
